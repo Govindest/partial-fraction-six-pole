@@ -175,4 +175,3 @@ theorem exists_root : ∃ x ∈ Metric.closedBall (0 : Fin 6 → ℝ) (radius : 
 end SixPoleBounds
 
 #print axioms SixPoleBounds.exists_root
-
