@@ -1,0 +1,5 @@
+Box radius: 1/1000000000
+Exact rational contraction and inward-map inequalities: PASS
+Midpoint step (decimal display): 2.7457971068749124e-13
+Jacobian norm upper bound (decimal display): 1.871118009443438e-05
+An admissible six-pole collision exists in this box.

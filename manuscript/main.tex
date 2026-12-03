@@ -1,0 +1,128 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.05in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\C}{\mathbb C}
+\newcommand{\R}{\mathbb R}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\RePart}{\operatorname{Re}}
+\newcommand{\ImPart}{\operatorname{Im}}
+\newcommand{\norm}[1]{\lVert #1\rVert_\infty}
+\title{A six-pole counterexample to fixed-real-part\\ partial-fraction uniqueness}
+\author{}
+\date{}
+\hypersetup{pdftitle={A six-pole counterexample to fixed-real-part partial-fraction uniqueness}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Two distinct sextuples of conjugate-paired pole parameters in the left half-plane with identical indexed real parts can have proportional vectors of normalized partial-fraction coefficients. An exact rational contraction certificate gives a counterexample to MathOverflow question 178616. The certificate persists over an explicit three-parameter box after normalization by dilation. A collision requires at least four poles. The existence of collisions with four or five poles remains unresolved here.
+\end{abstract}
+
+\section{The statement}
+
+An admissible list \(U=(u_1,\ldots,u_p)\) consists of \(m\) adjacent pairs \(a_j\pm\ii b_j\), positive imaginary member first, followed by \(p-2m\) real singletons. The block real parts are negative and distinct, and every \(b_j\) is positive. Define
+\[
+  C_i(U)=u_i\prod_{j\ne i}(u_j^2-u_i^2).
+\]
+The poles are nonzero and their squares are distinct, since negation takes the left half-plane to the right half-plane. Evaluating at \(x=-u_i^2\) after clearing denominators gives
+\[
+  \frac{1}{\prod_j(x+u_j^2)}
+  =\sum_i\frac{u_i/C_i(U)}{x+u_i^2}.
+\]
+Dunham~\cite{dunham} asks whether replacing \(s_i\) by \(t_i\) in this partial-fraction sum, while retaining the normalized coefficients \(1/C_i(S)\), must produce a nonconstant numerator when the lists are different but their indexed real parts agree. The update to the question asks for a common, nonzero real ratio \(C_i(S)/C_i(T)\). If the ratio is \(\sigma\), then \(1/C_i(S)=\sigma^{-1}/C_i(T)\). Thus every such collision gives the nonzero constant numerator \(\sigma^{-1}\) in the first formulation.
+
+\begin{theorem}
+There are distinct admissible lists \(S,T\) with \(p=6\), \(m=3\), and indexed real parts agreeing, such that \(C_i(S)=\sigma C_i(T)\) for every \(i\) and some \(\sigma>0\).
+\end{theorem}
+
+\section{Exact existence certificate}
+
+Let the three real parts be \((-1,-17/16,-5/4)\) and the positive height triples be \((b_1,b_2,b_3)\) for \(S\) and \((3b_1/2,d_2,d_3)\) for \(T\). Use the six unknowns
+\[
+  x=(b_1,b_2,b_3,d_2,d_3,\sigma).
+\]
+If \(D_i=C_i(S)-\sigma C_i(T)\), let \(F:\R^6\to\R^6\) consist of the real and imaginary parts of \(D_1,D_3,D_5\), in that order. The center is
+\[
+\begin{aligned}
+  c={}&(2.9941049733048,\ 1.2711307977864,\ 2.7827626941724,\\
+     &\phantom{(}4.1755423650449,\ 1.3091124514345,\ 6096646619/125000000000).
+\end{aligned}
+\]
+The terminating decimals denote exact rational numbers. Write \(r=10^{-9}\) and \(X=c+[-r,r]^6\). Every point of \(X\) gives positive heights, distinct lists and positive \(\sigma\). A zero of \(F\) verifies the three upper-pole equations. Complex conjugation within each list verifies the other three.
+
+Set \(J=DF(c)\) and \(A=J^{-1}\). The accompanying direct replay verifies invertibility by exact rational elimination and checks
+\begin{equation}\label{eq:nominal}
+  \norm{AF(c)}<3\cdot10^{-13},\qquad
+  \sup_{x\in X}\norm{I-A DF(x)}<1/20000,
+\end{equation}
+where the matrix norm is the maximum absolute row sum. For completeness, each complex term of \(D_i\) is a product of affine factors, by factoring every difference of squares. For a factor \(v_\ell+\sum_j w_{\ell j}h_j\) at \(c+h\), use \(|z|_1=|\RePart z|+|\ImPart z|\). The polynomial
+\[
+ P(t)=\prod_\ell\left(|v_\ell|_1+t\sum_j|w_{\ell j}|_1\right)
+\]
+bounds, degree by degree, the sum of coefficient norms of the product in \(h\). Submultiplicativity and the triangle inequality give this bound by expansion. On \([-r,r]^6\) the variation of the Jacobian row for either real component of the product is at most \(P'(r)-P'(0)\) in the row-sum norm. Indeed, the constant part has no derivative, the linear part has no derivative variation, and each degree \(k\) monomial contributes at most \(k r^{k-1}\) times its coefficient norm. Summing the two product bounds for each \(D_i\) and multiplying their row bounds by \(|A|\) bounds \(A(J-DF(x))\). This gives the second comparison in~\eqref{eq:nominal}. The first is a direct evaluation at the rational center.
+
+The map \(x\mapsto x-AF(x)\) is a contraction on \(X\), by the derivative bound along line segments. Its displacement at \(c\) plus \(r/20000\) is less than \(r\). It therefore maps the complete box to itself. The contraction mapping theorem gives a unique fixed point in that box. Since \(A\) is invertible, the fixed point is a zero of \(F\), proving the theorem. The center itself is used only for the bounds.
+
+\section{A three-parameter family}
+
+Allow the real parts to be \((-1,a_2,a_3)\) and set \(d_1=\rho b_1\). Let
+\[
+   (a_2,a_3,\rho)\in(-17/16,-5/4,3/2)+[-10^{-12},10^{-12}]^3.
+\]
+For each of the three upper poles let \(R_i=C_i(T)\overline{C_i(S)}\) and \(V_i=|C_i(S)|^2\), with \(i\in\{1,3,5\}\). Use a five-component polynomial map \(H\) in the five height variables, consisting of the three \(\ImPart R_i\) and the two cross-products
+\[
+  V_1\RePart R_i-V_i\RePart R_1,\qquad i\in\{3,5\}.
+\]
+Since \(V_i>0\), a zero gives a common nonzero real ratio \(C_i(T)/C_i(S)=R_i/V_i\), and hence a collision. Let \(c_0\) be the first five coordinates of \(c\), let \(\alpha=(a_2,a_3,\rho)\), and let \(A_0\) be the inverse height Jacobian at the two nominal centers. The family replay checks uniformly in the parameter box and the radius-\(r\) height box that
+\[
+  \norm{A_0 H(c_0,\alpha)}<10^{-10},
+  \qquad
+  \norm{I-A_0D_xH(x,\alpha)}<10^{-4}.
+\]
+In the first bound it encloses \(A_0D_\alpha H(c_0,\alpha)\) and applies the mean-value estimate in the parameter box; the second uses rational interval evaluation of the entire height Jacobian. The same contraction argument yields a unique height solution in the box for every parameter. All three pairs change, by the strict separation of their corresponding height intervals. The height Jacobian is invertible there by the second bound, so the solution depends locally real analytically on the parameters.
+
+The real parts remain ordered with maximal real part \(-1\), and the height ratio in the first block is \(\rho>1\). These three parameter values distinguish the resulting configurations even when allowing common positive dilation, simultaneous block permutations, or exchanging \(S,T\). In particular, change of scale alone does not produce this family.
+
+\section{Lower-pole constraints}
+
+\begin{proposition}
+No collision has only one changing conjugate pair. If \(k\) pairs change, then \(p\le4k\). In particular, the minimum pole count for a collision belongs to \(\{4,5,6\}\).
+\end{proposition}
+
+\begin{proof}
+Write \(w_i=1/C_i(S)\). Lagrange interpolation at the distinct squared poles, followed by leading-coefficient comparison, gives
+\[
+    \sum_i w_i s_i^{2j+1}=0\qquad(0\le j\le p-2).
+\]
+The same weights annihilate the corresponding odd moments of \(T\), since the coefficient vectors are proportional. With one changing pair and \(p\ge3\), subtracting the linear moments forces equality of the heights when its upper weight has nonzero imaginary part. If that weight is real, subtracting cubic moments forces equality of the squared heights, since \(\RePart((a+\ii b)^3)=a^3-3ab^2\), and both \(a\) and the weight are nonzero. For \(p=2\), factor the upper inverse coefficient as a fixed nonzero real constant times \(\ii b(a+\ii b)\). Real proportionality then forces equality of the heights because \(a\ne0\). With no changing pair the lists already coincide.
+
+If \(k\) pairs change, subtracting the moments at the two lists gives a homogeneous Vandermonde system with \(4k\) nodes, the squared poles in the old and new versions of the changed pairs. They are distinct by the block conditions and injectivity of squaring in the left half-plane. Each coefficient is a nonzero product of a weight and a signed pole. If \(p-1\ge4k\), the first \(4k\) rows form a square invertible Vandermonde matrix, a contradiction.
+\end{proof}
+
+For two conjugate pairs and any real singletons, the quotient of the upper-coefficient moduli factors as a positive constant times a strictly increasing function of one height divided by a strictly increasing function of the other. Indeed, the cross-pair magnitudes cancel from the quotient. The factor for a pair of height \(b\) and real part \(a\) is \(b\sqrt{a^2+b^2}\), times one factor \(|e^2-(a+\ii b)^2|\) for each singleton \(e\). The square of the latter is \((a^2-e^2)^2+2(a^2+e^2)b^2+b^4\). Thus a two-pair collision in four or five poles must change both heights in the same direction. The real singleton in the five-pole case also forces the common ratio to be positive. These restrictions leave both pole counts open.
+
+\clearpage
+\section*{Reproducibility, disclosure and priority}
+
+The exact Python checkers use integer and rational arithmetic with the standard library. The repository reproduces the direct six-variable proof, an independent sparse-polynomial replay of the five-variable proof, and the uniform family certificate. The mathematical argument above explains how their finite arithmetic implies existence. The supplied search for lower-pole rational starts is bounded.
+
+AI systems contributed substantively to numerical discovery, proof construction, exact computation, independent computational reimplementations, the investigation of smaller pole counts, formalization work, and manuscript preparation. Computational independence here refers to separate programs and derivations. No peer review or academic acceptance is asserted.
+
+The prior literature includes algorithms for partial-fraction expansion and its inverse \cite{chin}, a computational setting distinct from fixing pole real parts and comparing normalized coefficient vectors. There is also an ambient connection with the isoresidual fibration. Put \(P_U(z)=\prod_i(z^2-u_i^2)\). The form \(dz/P_U(z)\) has simple poles at \(\pm u_i\), opposite residues at each pair, and one zero at infinity. At \(u_i\) its residue is \((-1)^{p-1}/(2C_i(U))\). Our construction therefore gives two labeled differentials with identical residues after one is rescaled. Prior work counts these fibers, both generically and at resonant residue vectors~\cite{gendron,chenprado}. The count does not constrain corresponding real coordinates, order the conjugate pairs, or give two members of a single prescribed real slice. The accompanying audit records related dynamical results and the search for a solution of the exact question. We found no earlier collision with these prescribed-real-part constraints. Priority remains provisional.
+
+\begin{thebibliography}{9}
+\bibitem{dunham}
+Dunham, \emph{A question on partial fraction decompositions}, MathOverflow question 178616, 2014. \url{https://mathoverflow.net/questions/178616}.
+\bibitem{chin}
+F. Y. Chin, \emph{The partial fraction expansion problem and its inverse}, SIAM Journal on Computing \textbf{6} (1977), no.\ 3, 554--562. \href{https://doi.org/10.1137/0206040}{doi:10.1137/0206040}.
+\bibitem{gendron}
+Q. Gendron and G. Tahar, \emph{Isoresidual fibration and resonance arrangements}. \url{https://arxiv.org/abs/2007.14872}.
+\bibitem{chenprado}
+D. Chen and M. Prado, \emph{Counting differentials with fixed residues}. \url{https://arxiv.org/abs/2307.04221}.
+\end{thebibliography}
+\end{document}

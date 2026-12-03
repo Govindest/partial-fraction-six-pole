@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": ["MO178616Proof.six_pole_disproof"],
+  "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"]
+}

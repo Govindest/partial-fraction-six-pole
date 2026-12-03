@@ -1,0 +1,5 @@
+Exact rational Gaussian elimination and all inequalities: PASS
+Multiplier center: 6096646619/125000000000
+Multiplier interval: [3048323247/62500000000, 762080843/15625000000]
+Displacement bound (decimal display): 2.745797106879933e-13
+Contraction bound (decimal display): 4.048636314824327e-05

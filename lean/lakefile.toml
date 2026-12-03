@@ -1,0 +1,37 @@
+name = "PartialFractionSixPole"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "CenteredBounds"
+
+[[lean_lib]]
+name = "ContractionGate"
+
+[[lean_lib]]
+name = "SixPoleBounds"
+
+[[lean_lib]]
+name = "WitnessData"
+
+[[lean_lib]]
+name = "WitnessLink"
+
+[[lean_lib]]
+name = "CoefficientExpansion"
+
+[[lean_lib]]
+name = "ExpressionMatch"
+
+[[lean_lib]]
+name = "Complete"
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

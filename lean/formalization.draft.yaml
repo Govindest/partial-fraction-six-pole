@@ -1,0 +1,45 @@
+version: "v0.4"
+project:
+  name: "A six-pole counterexample for partial fractions with prescribed real parts"
+  description: >-
+    Two admissible and distinct sextuples of conjugate-paired pole parameters in
+    the open left half-plane share all corresponding real parts. The reciprocal
+    normalized partial-fraction coefficients of the first sextuple are a common
+    strictly positive real multiple of those of the second. Lean checks the
+    rational contraction certificate and the exact statement linkage.
+  authors: []  # Complete after a human confirms responsibility for this formalization.
+  responsible_maintainers: []
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.CV", "math.LO"]
+  msc2020: ["30D30", "03B35"]
+sources:
+  - title: "A six-pole counterexample to fixed-real-part partial-fraction uniqueness"
+    type: other
+    relationship: formalizes
+    note: "Add immutable URL to the accompanying proof manuscript when public."
+  - title: "A question on partial fraction decompositions"
+    type: "web discussion"
+    contributors: [{name: "Dunham", role: "Problem proposer"}]
+    id: "https://mathoverflow.net/questions/178616"
+    relationship: background
+related_formalizations:
+  - id: "https://github.com/lefttosolve2/open-math-agents/blob/e8c17d4f4cc0c658d7a01f050a63b1711bdb75ee/statements/mo-178616.lean"
+    relationship: adapts
+    note: "The Compared declaration is definitionally the negation of this exact statement."
+automation:
+  methods:
+    - method: agent
+      models: ["OpenAI Codex"]
+      framework: "MathLab and Codex"
+      tool_setup: "Lean, Mathlib, exact Python and independent AI-assisted replay"
+  notes: >-
+    AI systems contributed substantively to counterexample discovery, exact proof
+    development, computational reconstruction, the Lean formalization,
+    verification, and the manuscript. See AI_CONTRIBUTIONS.md.
+status:
+  scope: "The exact six-pole disproof. The three-parameter family and minimality bounds are mathematical and computational companion results."
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+review:
+  status: "agent-reviewed"
+  notes: "Separate exact rational reconstruction and full pinned Lean kernel verification. Human mathematical peer review and scholarly priority remain unconfirmed."

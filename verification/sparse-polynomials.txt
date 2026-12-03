@@ -1,0 +1,7 @@
+step < 3/10000000000000
+row bounds < ['3899293/100000000', '1833711/100000000', '3474881/100000000', '230607/5000000', '1382709/50000000']
+inward-map upper bound: 232107/5000000000000000 < 1/1000000000
+S Re/Im signs on positive-height poles: ['+-', '-+', '--']
+T Re/Im signs on positive-height poles: ['+-', '-+', '--']
+T/S multiplier enclosure: 410059/20000 < lambda < 25629/1250
+All exact rational assertions passed.
