@@ -1,6 +1,10 @@
-import SixPoleBounds
-import WitnessLink
-import CoefficientExpansion
+module
+
+public import SixPoleBounds
+public import WitnessLink
+public import CoefficientExpansion
+
+@[expose] public section
 
 namespace MO178616Proof
 

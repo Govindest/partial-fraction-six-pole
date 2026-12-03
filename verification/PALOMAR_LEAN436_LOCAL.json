@@ -1,0 +1,11 @@
+{
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_commit": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "checked_on": "2026-12-03",
+  "build": {"command": "lake build Solution Challenge", "status": "passed"},
+  "theorem": "MO178616Proof.six_pole_disproof",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "challenge_note": "Challenge.lean contains the intended theorem hole. The solution's axiom audit does not include sorryAx.",
+  "local_comparator": {"status": "requires-linux", "reason": "Lake's bwrap sandbox requires Linux namespaces. The sandbox was left enabled."},
+  "left_to_solve_artifact_sha256": "cade1ca51d9d53dbae7b93d157325c7555b3b1eb025f810508305989c19a84f6"
+}

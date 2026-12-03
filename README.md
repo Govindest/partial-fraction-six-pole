@@ -7,9 +7,7 @@ The witness is defined by a rational box and a contraction proof. Exact arithmet
 - [Manuscript PDF](manuscript/main.pdf) and [LaTeX source](manuscript/main.tex)
 - [Reproducibility instructions](REPRODUCIBILITY.md) and [verification logs](verification/)
 - [Statement and literature audit](LITERATURE_AUDIT.md)
-- [Pinned Lean proof](lefttosolve/proofs/mo-178616.lean) and [official local checker verdict](verification/LEFT_TO_SOLVE_CHECK.json)
+- [Pinned Lean proof](lefttosolve/proofs/mo-178616.lean.txt) and [official local checker verdict](verification/LEFT_TO_SOLVE_CHECK.json)
 - [Platform submission drafts](submission/) and [AI contributions](AI_CONTRIBUTIONS.md)
 
-This repository records mathematical and computational verification. It makes no claim of peer review, academic acceptance, or established scholarly priority.
-
-This is a local release candidate. Left to Solve and Palomar filings require the owner’s approval. The local checker verdict records the pinned build. Platform filing and editorial acceptance are separate events.
+The local Left to Solve checker accepted the pinned submission artifact. The standalone Lean 4.36.0 project in `lean/` proves the same result for Palomar preflight. Independent human mathematical review and scholarly priority assessment are pending.

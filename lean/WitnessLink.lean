@@ -1,5 +1,9 @@
-import WitnessData
-import ContractionGate
+module
+
+public import WitnessData
+public import ContractionGate
+
+@[expose] public section
 
 namespace MO178616Proof
 

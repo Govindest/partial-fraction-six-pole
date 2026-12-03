@@ -1,6 +1,6 @@
 __pycache__/
 *.py[cod]
-/.lake/
+.lake/
 *.aux
 *.log
 *.out

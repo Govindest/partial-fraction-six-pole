@@ -1,4 +1,8 @@
-import Mathlib
+module
+
+public import Mathlib
+
+@[expose] public section
 
 /-! Abstract closed-ball contraction gates for interval-Newton certificates. -/
 

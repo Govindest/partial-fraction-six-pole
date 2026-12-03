@@ -1,4 +1,8 @@
-import WitnessData
+module
+
+public import WitnessData
+
+@[expose] public section
 
 namespace MO178616Proof
 

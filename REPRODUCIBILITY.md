@@ -23,12 +23,11 @@ Compile the PDF with Tectonic, with the usual TeX packages available in its bund
 
 ## Lean verification
 
-The formal proof pins Lean 4.33.1 and Mathlib commit
-`0df444a360eaa60ab8c11dca51a86af692955474`.
+The Palomar module project pins Lean 4.36.0 and Mathlib commit
+`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. The exact Left to Solve artifact was separately checked on Lean 4.33.1.
 
 ```sh
 cd lean
-lake update
 lake exe cache get
 lake build Solution Challenge
 ```

@@ -7,8 +7,8 @@ project:
     normalized partial-fraction coefficients of the first sextuple are a common
     strictly positive real multiple of those of the second. Lean checks the
     rational contraction certificate and the exact statement linkage.
-  authors: []  # Complete after a human confirms responsibility for this formalization.
-  responsible_maintainers: []
+  authors: ["Govind Ramanan"]
+  responsible_maintainers: ["Govind Ramanan"]
   license: "Apache-2.0"
 classification:
   arxiv: ["math.CV", "math.LO"]
@@ -16,8 +16,9 @@ classification:
 sources:
   - title: "A six-pole counterexample to fixed-real-part partial-fraction uniqueness"
     type: other
+    id: "https://github.com/Govindest/partial-fraction-six-pole/blob/main/manuscript/main.pdf"
     relationship: formalizes
-    note: "Add immutable URL to the accompanying proof manuscript when public."
+    note: "The accompanying mathematical manuscript gives the exact analytic and computational construction. The source is also included in this project snapshot."
   - title: "A question on partial fraction decompositions"
     type: "web discussion"
     contributors: [{name: "Dunham", role: "Problem proposer"}]
@@ -34,11 +35,16 @@ automation:
       framework: "MathLab and Codex"
       tool_setup: "Lean, Mathlib, exact Python and independent AI-assisted replay"
   notes: >-
-    AI systems contributed substantively to counterexample discovery, exact proof
-    development, computational reconstruction, the Lean formalization,
-    verification, and the manuscript. See AI_CONTRIBUTIONS.md.
+    Govind Ramanan directed the research and confirmed responsibility for the
+    Lean formalization. AI systems contributed substantively to counterexample
+    discovery, exact proof development, computational reconstruction, the Lean
+    formalization, verification, literature comparison, and the manuscript.
+    The formalization attribution is separate from a scholarly manuscript byline.
+    See AI_CONTRIBUTIONS.md.
 status:
   scope: "The exact six-pole disproof. The three-parameter family and minimality bounds are mathematical and computational companion results."
+  sorry_count: 0
+  sorry_in_definitions: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
 review:
   status: "agent-reviewed"

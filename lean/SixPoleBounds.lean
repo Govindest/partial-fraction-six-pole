@@ -1,5 +1,9 @@
-import CenteredBounds
-import ContractionGate
+module
+
+public import CenteredBounds
+public import ContractionGate
+
+@[expose] public section
 
 namespace SixPoleBounds
 

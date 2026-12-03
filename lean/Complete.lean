@@ -1,4 +1,8 @@
-import ExpressionMatch
+module
+
+public import ExpressionMatch
+
+@[expose] public section
 
 namespace MO178616Proof
 
